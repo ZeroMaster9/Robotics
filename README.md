@@ -33,4 +33,4 @@ All sketches compile for the Arduino Uno with `arduino-cli` (core `arduino:avr` 
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+MIT. See `LICENSE`.
