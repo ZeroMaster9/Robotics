@@ -60,11 +60,11 @@ void loop() {
 if(Serial.available()>0){
 Reading=Serial.read();
 switch(Reading){
-case ‘F’: forword(); break;
-case ’B’: backword(); break;
-case ‘R’: right(); break;
-case ‘L’ : left(); break;
-case ‘S’ :stopp(); break;
+case 'F': forword(); break;
+case 'B': backword(); break;
+case 'R': right(); break;
+case 'L' : left(); break;
+case 'S' :stopp(); break;
 }
 }
 }
