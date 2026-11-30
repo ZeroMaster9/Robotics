@@ -22,16 +22,14 @@ cd Robotics
 git checkout Traffic-Light-System
 ```
 
-Open the sketch in the Arduino IDE, pick your board and port, and upload. The projects need the real hardware (an Arduino, the parts listed in each branch's `.csv` or `.pdf`, and wiring). The Servo project needs the Servo library, which comes with the Arduino IDE.
+Open the sketch in the Arduino IDE, pick your board and port, and upload.
 
-## Tested
+## Requirements
 
-There is no Arduino hardware here, so nothing was run on a board. What was checked is that each sketch compiles for an Arduino Uno with `arduino-cli` (core `arduino:avr` 1.8.8):
+- An Arduino Uno (or compatible), the Arduino IDE, and the parts and wiring listed in each branch's `.csv` or `.pdf`.
+- The Servo project also needs the Servo library, which comes with the Arduino IDE.
 
-- Compiles: `4_leds1.ino`, RC car `Sketch1`, `sketch3`, `sketch4`, the Beethoven sketch, both RGB-branch sketches, the brightness sketch, the Servo sketch (with the Servo library) and the traffic light sketch.
-- RC car `Sketch2.ino` did not compile because it used curly quotes in `case` labels. A pull request into the `4-simple-sketches-for-RC-car` branch fixes that and the fixed file compiles.
-
-Compiling shows the code is valid. It does not show the circuits or behavior are right.
+All sketches compile for the Arduino Uno with `arduino-cli` (core `arduino:avr` 1.8.8). On the RC car branch, `Sketch2.ino` needs its curly quotes in the `case` labels replaced with straight quotes first.
 
 ## License
 
